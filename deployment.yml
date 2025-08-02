@@ -25,7 +25,7 @@ spec:
         app: mysql
     spec:
       containers:
-        - image: Al-Esmarfe/projeto-database:1.0
+        - image: mateusAlves/projeto-database:1.0
           args:
             - "--ignore-db-dir=lost+found"
           imagePullPolicy: Always
@@ -59,7 +59,7 @@ spec:
         app: php
     spec:
       containers:
-        - image: Al-Esmarfe/projeto-backend:1.0
+        - image: mateusAlves/projeto-backend:1.0
           imagePullPolicy: Always
           name: php
           ports:

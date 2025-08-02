@@ -1,12 +1,12 @@
 echo "Criando as imagens................"
 
-docker build -t Al-Esmarfe/projeto-backend:1.0 backend/.
-docker build -t Al-Esmarfe/projeto-database:1.0 database/.
+docker build -t mateusAlves/projeto-backend:1.0 backend/.
+docker build -t mateusAlves/projeto-database:1.0 database/.
 
 echo "Realizando o push das imagens para o Docker Hub..."
 
-docker push Al-Esmarfe/projeto-backend:1.0
-docker push Al-Esmarfe/projeto-database:1.0
+docker push mateusAlves/projeto-backend:1.0
+docker push mateusAlves/projeto-database:1.0
 
 echo "Criando serviços no cluster Kubernetes..."
 kubectl apply -f ./services.yml
